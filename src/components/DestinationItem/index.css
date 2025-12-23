@@ -1,0 +1,26 @@
+/* Write your CSS here */
+
+.list-item {
+  list-style-type: none;
+  width: 220px;             
+  margin: 10px;  
+  
+}
+
+.image {
+  width: 200px;
+}
+
+.image-box {
+  width: 200px;
+}
+
+.image-name {
+  font-size: 21px;
+}
+
+@media screen and (max-width: 991px) {
+  .image-box {
+    width: 250px;
+  }
+}
